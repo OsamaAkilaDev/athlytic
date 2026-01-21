@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main: black;
+  --color-main-100: #0f0f0f;
+  --color-main-200: #242424;
+  --color-main-300: #525050;
+
+  --color-unselected: #64748b;
+  --color-selected: #0096aa;
+  --color-selected-100: #1d2a4a;
+}
+
+body {
+  padding-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  padding-bottom: var(
+    --safe-area-inset-bottom,
+    env(safe-area-inset-bottom, 0px)
+  );
+  padding-left: var(--safe-area-inset-left, env(safe-area-inset-left, 0px));
+  padding-right: var(--safe-area-inset-right, env(safe-area-inset-right, 0px));
+  background-color: black;
+  font-family: Inter;
+}
+
+body {
+  @apply bg-main px-4 w-full text-white h-screen;
+}
+
+.border {
+  @apply border-main-200 border-2 border-solid;
+}
+
+.bubble {
+  @apply bg-main-100 border-2 rounded-lg border-main-200 border-solid;
+}
